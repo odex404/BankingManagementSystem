@@ -1,0 +1,14 @@
+# Compiled output
+out/
+*.class
+
+# External libraries (download separately, see README)
+lib/*.jar
+
+# Environment / secrets
+.env
+*.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
